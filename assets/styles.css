@@ -1,0 +1,255 @@
+/* Font Definitions */
+/* Sans-Serif for Titles/Headers */
+:root {
+  --font-header: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Courier New', Courier, monospace; /* Typewriter/Monospace */
+  --color-primary: #000;
+  --color-secondary: #0f0; /* Green hover/highlight */
+  --color-background: #fff;
+}
+
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: var(--font-header);
+  background: var(--color-background);
+  color: var(--color-primary);
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  padding-top: 50px;
+  text-transform: uppercase;
+  scroll-behavior: smooth;
+}
+
+/* Typewriter Font for Body Text */
+p, .action-link, #contact p, footer p, .music-links a { 
+    font-family: var(--font-body);
+    letter-spacing: 0.5px;
+    text-transform: none; /* Keep body text readable */
+    margin: 5px auto; 
+    max-width: 90%;
+}
+
+/* Fixed Top Navigation Bar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--color-background);
+  border-bottom: 1px solid #ddd;
+  padding: 15px 5vw;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  text-transform: uppercase;
+}
+.brand-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+.nav-links a:hover {
+    color: var(--color-secondary);
+}
+
+/* Hero Section (Full Screen) */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  border-bottom: 1px solid #eee;
+}
+.hero img {
+  width: 150px;
+  height: auto;
+  margin-bottom: 20px;
+}
+.hero-title {
+  font-size: 4rem; 
+  font-weight: 900;
+  margin: 10px 0;
+  line-height: 1;
+  letter-spacing: 5px;
+}
+.hero-sub {
+  font-size: 1.2rem;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* Content Section Styling (TIGHT LAYOUT) */
+.section {
+  padding: 40px 5vw; 
+  max-width: 1200px;
+  margin: 0 auto;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center; 
+}
+
+/* TRAVIS SCOTT STYLE HEADER */
+.section-title {
+  font-size: 3rem; 
+  font-weight: 900;
+  margin: 0 auto 15px auto; 
+  width: fit-content; 
+  border-bottom: 3px solid var(--color-primary); 
+  padding-bottom: 5px;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: var(--font-header);
+}
+
+/* Image Styling */
+.section img.art {
+  max-width: 100%;
+  height: auto;
+  margin: 15px auto; 
+  border: 1px solid #ddd;
+}
+
+/* Music & Merch Links */
+.embed-wrap {
+    width: 100%;
+    max-width: 600px; 
+    margin-bottom: 15px;
+}
+.embed-wrap iframe {
+    border-radius: 12px;
+    border: 1px solid #eee !important;
+}
+
+.music-links {
+    margin: 10px 0;
+}
+
+.music-links a {
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-primary);
+    padding-bottom: 2px;
+}
+.music-links a:hover {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+}
+
+.action-link {
+    font-size: 1rem;
+    margin-top: 10px; 
+    display: block;
+}
+/* Action link text (Typewriter) */
+.action-link a {
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 2px;
+    transition: color 0.2s, border-bottom-color 0.2s;
+    text-transform: uppercase; 
+    font-family: var(--font-body);
+}
+.action-link a:hover {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+}
+
+/* Contact Links */
+#contact p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+/* Contact link text (Typewriter) */
+#contact a {
+  color: var(--color-primary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-primary);
+  transition: color 0.2s, border-bottom-color 0.2s;
+  font-family: var(--font-body);
+}
+#contact a:hover {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+}
+
+/* ABOUT Section Layout */
+#about {
+    flex-direction: row;
+    gap: 5%;
+    justify-content: center;
+    align-items: flex-start; 
+    text-align: left;
+}
+#about .section-title {
+    width: 100%;
+    text-align: center;
+    border-bottom: none;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.bio-column {
+    width: 45%;
+    margin: 0; 
+}
+.bio-column p {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: left; 
+}
+/* Column spanning for the long bio */
+.bio-column.detailed {
+    column-count: 2; 
+    column-gap: 40px;
+    width: 50%;
+}
+
+/* Footer (Typewriter) */
+footer {
+    padding: 30px 5vw; 
+    text-align: center;
+    font-size: 0.75rem;
+    color: #888;
+    text-transform: none;
+    font-family: var(--font-body);
+}
+
+/* Media Query for Responsiveness */
+@media (max-width: 768px) {
+    .nav-links a {
+        margin-left: 10px;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    #about {
+        flex-direction: column;
+        align-items: center; 
+    }
+    .bio-column, .bio-column.detailed {
+        width: 100%;
+        column-count: 1;
+        margin-bottom: 20px;
+    }
+    .bio-column p {
+        text-align: center;
+    }
+}
