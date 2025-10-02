@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMALII WORLD - IN PURSUIT OF FR33DOM</title>
+  
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <meta name="theme-color" content="#000000">
+
+  <link rel="canonical" href="https://amalii.world">
+  <meta name="description" content="Flairr Amalii | Artist, Producer, Rapper, and Visionary. IN PURSUIT OF FR33DOM. Explore new music, merch, art, and the Demigodd Society.">
+  <meta name="keywords" content="Flairr Amalii, Amalii World, Bullion Van, Demigodd Society, Afrobeats, Rap, Nigerian Music, Jos HipHop">
+  <meta name="author" content="Flairr Amalii">
+
+  <meta property="og:title" content="AMALII WORLD - IN PURSUIT OF FR33DOM">
+  <meta property="og:description" content="Flairr Amalii | Music, Merch, Art, Society. From Jenta to the world.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amalii.world">
+  <meta property="og:image" content="assets/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AMALII WORLD - IN PURSUIT OF FR33DOM">
+  <meta name="twitter:description" content="Flairr Amalii | Music, Merch, Art, Society. From Jenta to the world.">
+  <meta name="twitter:image" content="assets/logo.png">
+
+  <link rel="preload" as="image" href="assets/logo.png">
+  <link rel="dns-prefetch" href="https://open.spotify.com/artist/7iTdROtH8HrnqHiBud7c9k?si=OhSv2289TH2zHyKHeKeNbQ">
+  <link rel="dns-prefetch" href="https://music.apple.com">
+  <link rel="dns-prefetch" href="https://www.youtube.com">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XNT4CYF64K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XNT4CYF64K'); 
+  </script>
+
+  <style>
+    /* GLOBAL */
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background: #fff;
+      color: #000;
+      line-height: 1.7;
+      letter-spacing: 0.3px;
+      padding-top: 60px;
+      scroll-behavior: smooth;
+      transition: background 0.5s, color 0.5s;
+      font-size: 18px;
+    }
+    p, .music-links a, .action-link a, #contact a, footer, .product-price { 
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      padding: 15px 30px;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    .brand-title { font-weight: 700; letter-spacing: 2px; }
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #000;
+      font-size: 0.9rem;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: #0f0; }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex; flex-direction: column;
+      justify-content: center; align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .hero img { width: 150px; margin-bottom: 25px; }
+    .hero h1 { font-size: 3.5rem; font-weight: 900; letter-spacing: 5px; margin-bottom: 15px; }
+    .hero p { font-size: 1.2rem; color: #777; margin: 10px 0 30px; }
+
+    /* SECTIONS */
+    section {
+      padding: 60px 5vw;
+      max-width: 1200px;
+      margin: 0 auto;
+      border-bottom: 1px solid #eee;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2.5rem;
+      font-weight: 900;
+      margin: 0 auto 25px;
+      border-bottom: 3px solid #000;
+      width: fit-content;
+      text-transform: uppercase;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+    section img {
+      max-width: 100%;
+      height: auto;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+    }
+
+    /* MERCH + ART GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .grid-item {
+      border: 1px solid #000;
+      padding: 15px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+    }
+    .grid-item h3 {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+    }
+    .grid-item p {
+      font-size: 0.9rem;
+      margin: 0 0 10px 0;
+      color: #555;
+    }
+    .grid-item .price {
+      font-size: 1rem;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .grid-item a {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 2px solid #000;
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+      font-size: 0.9rem;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      text-transform: uppercase;
+      transition: all 0.3s;
+    }
+    .grid-item a:hover {
+      background: #0f0;
+      border-color: #0f0;
+      color: #000;
+    }
+
+    /* ABOUT */
+    #about { display: flex; gap: 5%; flex-wrap: wrap; text-align: left; }
+    .bio-column { flex: 1; min-width: 300px; }
+    .bio-column p { font-size: 0.95rem; line-height: 1.8; margin-bottom: 20px; color: #333; }
+
+    /* LINKS */
+    .action-link a, #contact a {
+      color: #000;
+      text-decoration: none;
+      border-bottom: 1px solid #000;
+      transition: color 0.3s, border-color 0.3s;
+    }
+    .action-link a:hover, #contact a:hover { color: #0f0; border-color: #0f0; }
+
+    /* FOOTER */
+    footer { padding: 20px; text-align: center; font-size: 0.8rem; color: #888; }
+
+    /* DARK MODE */
+    body.dark-mode { background: #121212; color: #e0e0e0; }
+    body.dark-mode nav { background: #121212; border-color: #333; }
+    body.dark-mode .nav-links a { color: #e0e0e0; }
+    
+    body.dark-mode a {
+      color: #0f0; 
+    }
+    body.dark-mode a:hover {
+      color: #e0e0e0; 
+    }
+
+    body.dark-mode .nav-links a:hover { color: #0f0; }
+    body.dark-mode section { border-color: #333; }
+    body.dark-mode section h2 { border-color: #e0e0e0; }
+    body.dark-mode .hero p { color: #aaa; }
+    /* FIX FOR ABOUT SECTION TEXT VISIBILITY */
+    body.dark-mode .bio-column p { color: #e0e0e0; } 
+
+    body.dark-mode .grid-item { border-color: #e0e0e0; }
+    body.dark-mode .grid-item p { color: #aaa; }
+    body.dark-mode .grid-item a { border-color: #e0e0e0; color: #e0e0e0; }
+    body.dark-mode .grid-item a:hover { border-color: #0f0; color: #000; background: #0f0; }
+    body.dark-mode footer { color: #aaa; }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+      section h2 { font-size: 2rem; }
+      body { font-size: 16px; }
+      #about { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="brand-title">AMALII WORLD</div>
+    <div class="nav-links">
+      <a href="#music">MUSIC</a>
+      <a href="#merch">MERCH</a>
+      <a href="#art">ART</a>
+      <a href="#society">SOCIETY</a>
+      <a href="#contact">TALK</a>
+      <a href="#about">ABOUT</a>
+      <a href="#" id="dark-mode-toggle">DARK MODE</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <img src="assets/logo.png" alt="Amalii World Logo" loading="lazy">
+    <h1>FLAIRR AMALII</h1>
+    <p>IN PURSUIT OF FR33DOM</p>
+  </div>
+
+  <section id="music">
+    <h2>NEW MUSIC</h2>
+    <p>Listen on: 
+      <a href="https://open.spotify.com/artist/7iTdROtH8HrnqHiBud7c9k?si=OhSv2289TH2zHyKHeKeNbQ" target="_blank">Spotify</a>,
+      <a href="https://music.apple.com/us/artist/flairr-amalii/1553275218" target="_blank">Apple Music</a>, 
+      <a href="http://www.youtube.com/@FlairrAmalii" target="_blank">YouTube</a>
+    </p>
+    <iframe style="border-radius:12px; max-width:100%;" src="https://open.spotify.com/embed/artist/7iTdROtH8HrnqHiBud7c9k" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <img src="assets/music_screenshots.png" alt="Screenshot of Bullion Van streaming on Spotify and Apple Music" loading="lazy">
+    <p>Listeners’ choice. From Jenta to the world.</p>
+  </section>
+
+  <section id="merch">
+    <h2>MERCH</h2>
+    <div class="grid">
+      <div class="grid-item">
+        <img src="assets/hoodie.png" alt="Wolfskin Hoodie with Demigodd cross embroidery" loading="lazy">
+        <h3>Wolfskin Hoodie</h3>
+        <p>Black hoodie with Demigodd cross embroidery.</p>
+        <div class="price">₦ 25,000</div>
+        <a href="https://www.instagram.com/wearwolfskin" target="_blank">BUY NOW</a>
+      </div>
+      <div class="grid-item">
+        <img src="assets/balaclava.png" alt="Black Balaclava featuring Demigodd Cross" loading="lazy">
+        <h3>Balaclava</h3>
+        <p>Black balaclava featuring the Demigodd cross.</p>
+        <div class="price">₦ 10,000</div>
+        <a href="https://www.instagram.com/wearwolfskin" target="_blank">BUY NOW</a>
+      </div>
+      <div class="grid-item">
+        <img src="assets/tshirt.png" alt="Wolfskin Cotton Shirt with minimal print" loading="lazy">
+        <h3>Wolfskin Shirt</h3>
+        <p>Premium cotton shirt with minimal print.</p>
+        <div class="price">₦ 15,000</div>
+        <a href="https://www.instagram.com/wearwolfskin" target="_blank">BUY NOW</a>
+      </div>
+    </div>
+    <div class="action-link" style="margin-top:30px;">
+      <a href="https://www.instagram.com/wearwolfskin" target="_blank">VIEW ALL ON INSTAGRAM</a>
+    </div>
+  </section>
+
+  <section id="art">
+    <h2>ART</h2>
+    <div class="grid">
+      <div class="grid-item">
+        <img src="assets/art1.png" alt="Original digital artwork by Flairr Amalii" loading="lazy">
+        <h3>Untitled I</h3>
+        <p>Exclusive digital piece from the Demigodd series.</p>
+        <div class="price">₦ 50,000</div>
+        <a href="mailto:contact@amalii.world?subject=Purchase Art Untitled I">INQUIRE</a>
+      </div>
+      <div class="grid-item">
+        <img src="assets/art2.png" alt="Canvas painting by Flairr Amalii" loading="lazy">
+        <h3>Untitled II</h3>
+        <p>Hand-painted artwork on canvas, limited edition.</p>
+        <div class="price">₦ 80,000</div>
+        <a href="mailto:contact@amalii.world?subject=Purchase Art Untitled II">INQUIRE</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="society">
+    <h2>SOCIETY</h2>
+    <img src="assets/cross.png" alt="Demigodd Cross Symbol" loading="lazy">
+    <p>The Demigodd Society consists of highly sufficient individuals who believe in themselves and God, supporting the Demigodd mission as heralded by Flairr.</p>
+    <div class="action-link">
+      <a href="https://www.instagram.com/dmgdx_" target="_blank">JOIN HERE</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>CONTACT</h2>
+    <p>Email: <a href="mailto:contact@amalii.world">contact@amalii.world</a></p>
+    <p>Follow: 
+      <a href="https://www.instagram.com/flairr_amalii" target="_blank">Instagram</a> | 
+      <a href="https://open.spotify.com/artist/7iTdROtH8HrnqHiBud7c9k?si=OhSv2289TH2zHyKHeKeNbQ" target="_blank">Spotify</a>
+    </p>
+  </section>
+
+  <section id="about">
+    <h2>FLAIRR AMALII</h2>
+    <div class="bio-column">
+      <p>Artist, producer, rapper, singer, and songwriter. Born John-Louis Okoh Amalii in Jos, Nigeria. Signed with UnitedMasters Music Africa.</p>
+      <p>Flairr Amalii describes himself as an "oddball" and a "popular loner," admitting to a lifelong struggle to fit in. Conversely, he regards himself and his fans as "Demigodds, the first children of God." The success of "Bullion Van" triggered "a mental change," showing he could embrace his quirks while making music that resonates.</p>
+    </div>
+    <div class="bio-column">
+      <p>His viral single, "Bullion Van," gained traction in Lagos and the FCT, generating a buzz that is poised to launch his career. "Bullion Van" blends afroswing, afrobeats, and rap, creating a unique fusion that signals a new phase in Nigerian music.</p>
+      <p>At 15, Flairr began his music career with longtime friend Smokey. Together, they formed "Lemaraq Music." Dissatisfied with local production quality, Flairr taught himself production, eventually co-founding 37Wolfgang with Smokey. Under 37Wolfgang, Flairr released "Bullion Van," amassing over 200,000 streams in five months. His momentum secured a joint venture with UnitedMasters Music Africa for future releases.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 AMALII WORLD. ALL RIGHTS RESERVED. IN PURSUIT OF FR33DOM.</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('dark-mode-toggle');
+    const body = document.body;
+    const key = 'amalii_dark_mode';
+    const saved = localStorage.getItem(key);
+
+    if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      body.classList.add('dark-mode');
+      toggle.textContent = 'LIGHT MODE';
+    }
+
+    toggle.addEventListener('click', e => {
+      e.preventDefault();
+      body.classList.toggle('dark-mode');
+      const mode = body.classList.contains('dark-mode') ? 'dark' : 'light';
+      localStorage.setItem(key, mode);
+      toggle.textContent = mode === 'dark' ? 'LIGHT MODE' : 'DARK MODE';
+    });
+  </script>
+</body>
+</html>
